@@ -11,13 +11,7 @@ ir nustatyti geriausią bei silpniausią kategoriją.
 ## Paleidimas
 
 ```
-python score.py
-```
-
-Arba su failu:
-
-```
-python score.py < duomenys.txt
+python main.py
 ```
 
 ## Įvesties formatas
@@ -38,7 +32,7 @@ iki 5 žaidimų taškų, atskirti tarpais:
 Kiekvienos kategorijos (1–10) sumos, po jų — daugiausiai
 ir mažiausiai taškų surinkusios kategorijos.
 
-## Konstantos (score.py)
+## Konstantos (main.py)
 
 | Konstanta | Reikšmė | Paskirtis            |
 |-----------|---------|----------------------|

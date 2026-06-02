@@ -37,7 +37,7 @@ if used:
     max_cat_str = ", ".join(map(str, max_cat))
     min_cat_str = ", ".join(map(str, min_cat))
 
-    print(f"Daugiausiai: {max_cat_str}: {max_score}")
-    print(f"Mažiausiai: {min_cat_str}: {min_score}")
+    print(f"Daugiausia: {max_cat_str}: {max_score}")
+    print(f"Mažiausia: {min_cat_str}: {min_score}")
     
 # ----------------------------------------------------------------
